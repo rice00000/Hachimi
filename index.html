@@ -3,28 +3,247 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity WebGL Player | twohands</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hachimi</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+    <style>
+      body {
+        margin: 0;
+        background: #ebe3d9;
+        font-family: Arial, sans-serif;
+        color: #2b2b2b;
+      }
+
+      .nav,
+      .box,
+      .unity-box {
+        max-width: 960px;
+        margin: 18px auto;
+        padding: 18px;
+        border: 2px solid #dbc8b8;
+        border-radius: 18px;
+        background: #dfd6cc;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+      }
+
+      .nav {
+        text-align: center;
+        background: #604a3e;
+      }
+
+      .nav a {
+        color: rgb(218, 211, 197);
+        margin: 0 14px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .hero-image,
+      .shot {
+        width: 100%;
+        display: block;
+        border-radius: 14px;
+      }
+
+      .shot {
+        margin-top: 14px;
+      }
+
+      .block {
+        min-height: 120px;
+        margin-top: 14px;
+        border: 2px dashed #cdb49e;
+        border-radius: 14px;
+        background: #dfd6cc;
+        padding: 18px;
+      }
+
+      .info-title {
+        margin: 0 0 10px 0;
+        color: #604a3e;
+        font-size: 24px;
+      }
+
+      .role-line {
+        margin: 0;
+        font-size: 22px;
+        color: #6f513f;
+      }
+
+      .intro-quote {
+        margin: 0 0 18px 0;
+        padding-left: 18px;
+        border-left: 5px solid #cdb49e;
+        color: #9a612e;
+        font-size: 13px;
+        font-style: italic;
+        line-height: 1.45;
+      }
+
+      .info-subtitle {
+        margin: 18px 0 8px 0;
+        color: #9a612e;
+        font-size: 18px;
+      }
+
+      .controls {
+        margin: 0;
+        padding-left: 26px;
+        color: #9a612e;
+        line-height: 1.5;
+      }
+
+      .controls strong {
+        color: #604a3e;
+      }
+
+      .info-text {
+        margin: 0;
+        color: #9a612e;
+        line-height: 1.55;
+      }
+
+        /* Unity Part Style Start, Provided by Unity */
+
+        .unity-box {
+        background: #1d1817;
+        color: rgb(226, 223, 214);
+      }
+
+      #unity-container {
+        position: relative;
+        width: 960px;
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+      #unity-canvas {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 14px;
+        background: #231f20;
+      }
+
+      #unity-loading-bar {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        width: 154px;
+        margin: 18px auto 0;
+      }
+
+      #unity-progress-bar-empty {
+        margin-left: 0;
+      }
+
+      #unity-warning {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        margin: 12px auto 0;
+      }
+
+      #unity-footer {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 12px;
+      }
+    </style>
   </head>
   <body>
-    <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
-      <div id="unity-loading-bar">
-        <div id="unity-logo"></div>
-        <div id="unity-progress-bar-empty">
-          <div id="unity-progress-bar-full"></div>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="empty-eyes.html">Empty Eyes</a>
+      <a href="tower-of-infinity.html">Tower of Infinity</a>
+      <a href="https://www.notion.so/Wei-Xu-s-Cozy-Home-Page-Portfolio-2bf8f16def328065be8ed734137f7cc7">Portfolio</a>
+    </div>
+
+    <div class="box">
+      <h1 id="hometitle">My Game Jam Projects</h1>
+      <style>
+        #hometitle {
+          margin-top: 0px;
+          font-size: 46px;
+        }
+      </style>
+      <h1 id="game-title">
+        
+        <a href="https://zhuazhua0324.itch.io/purrtector"><u>Hachimi</u></a>
+      </h1>
+      <style>
+        #game-title a {
+          color: #604a3e;
+          
+          text-decoration: none;
+        }
+      </style>
+
+
+      <!-- Unity Part Start -->
+
+    <div class="unity-box">
+      <div id="unity-container">
+        <canvas id="unity-canvas" width="960" height="600"></canvas>
+        <div id="unity-loading-bar">
+          <div id="unity-progress-bar-empty">
+            <div id="unity-progress-bar-full"></div>
+          </div>
+        </div>
+        <div id="unity-warning"></div>
+        <div id="unity-footer">
+          <div id="unity-fullscreen-button"></div>
         </div>
       </div>
-      <div id="unity-warning"> </div>
-      <div id="unity-footer">
-        <div id="unity-webgl-logo"></div>
-        <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">twohands</div>
-      </div>
     </div>
-    <script>
 
+    <!-- Unity Part End -->
+
+      
+      <div class="block">
+        <h2 class="info-title">My Role</h2>
+        <p class="role-line">- composer, audio designer, and programmer</p>
+      </div>
+      <div class="block">
+        <p class="intro-quote">
+          Meet Hachimi, a stray cat who decides today is not the day a girl gives up. In this cozy but deeply emotional adventure, you are not
+          just a pet, you are a secret guardian working in the shadows to keep the darkness at bay.
+        </p>
+        <h3 class="info-subtitle">Keyboard Controls</h3>
+        <ul class="controls">
+          <li><strong>WASD</strong> - Move</li>
+          <li><strong>Space</strong> - Jump/Next text</li>
+          <li><strong>E</strong> - Interact</li>
+          <li><strong>R</strong> - Skip Dialogue (Fast Forward)</li>
+          <li><strong>Touch Screen or Mouse</strong> - Full Support</li>
+
+        </ul>
+        <h3 class="info-subtitle">Introduction</h3>
+        <p class="info-text">
+          The two hands touching in the image reminded us of the theme of
+          salvation. We wanted to create a warm, life-like game. Thus, we
+          thought of the story of a cat and its owner warming each other,
+          depicting how spending time with the kitten gradually makes one more cheerful and optimistic.
+        </p>
+      </div>
+      <div class="block"></div>
+    </div>
+
+    <div class="box">
+      <img class="shot" src="https://img.itch.zone/aW1nLzI0ODY3MjY3LnBuZw==/original/Jc7rhq.png" alt="Game image one">
+      <img class="shot" src="https://img.itch.zone/aW1nLzI0ODY3Mjc1LnBuZw==/original/iSsOrD.png" alt="Game image two">
+    </div>
+
+
+
+
+
+
+    <script>
+      // Unity Loader JS Script, Provided by Unity
       var container = document.querySelector("#unity-container");
       var canvas = document.querySelector("#unity-canvas");
       var loadingBar = document.querySelector("#unity-loading-bar");
@@ -32,27 +251,28 @@
       var fullscreenButton = document.querySelector("#unity-fullscreen-button");
       var warningBanner = document.querySelector("#unity-warning");
 
-      // Shows a temporary message banner/ribbon for a few seconds, or
-      // a permanent error message on top of the canvas if type=='error'.
-      // If type=='warning', a yellow highlight color is used.
-      // Modify or remove this function to customize the visually presented
-      // way that non-critical warnings and error messages are presented to the
-      // user.
       function unityShowBanner(msg, type) {
         function updateBannerVisibility() {
-          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+          warningBanner.style.display = warningBanner.children.length ? "block" : "none";
         }
-        var div = document.createElement('div');
+
+        var div = document.createElement("div");
         div.innerHTML = msg;
         warningBanner.appendChild(div);
-        if (type == 'error') div.style = 'background: red; padding: 10px;';
-        else {
-          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-          setTimeout(function() {
+
+        if (type == "error") {
+          div.style = "background: red; padding: 10px;";
+        } else {
+          if (type == "warning") {
+            div.style = "background: yellow; padding: 10px;";
+          }
+
+          setTimeout(function () {
             warningBanner.removeChild(div);
             updateBannerVisibility();
           }, 5000);
         }
+
         updateBannerVisibility();
       }
 
@@ -66,66 +286,27 @@
         companyName: "DefaultCompany",
         productName: "twohands",
         productVersion: "0.1",
-        showBanner: unityShowBanner,
+        showBanner: unityShowBanner
       };
-
-      // By default, Unity keeps WebGL canvas render target size matched with
-      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
-      // Set this to false if you want to decouple this synchronization from
-      // happening inside the engine, and you would instead like to size up
-      // the canvas DOM size and WebGL render target sizes yourself.
-      // config.matchWebGLToCanvasSize = false;
-
-      // If you would like all file writes inside Unity Application.persistentDataPath
-      // directory to automatically persist so that the contents are remembered when
-      // the user revisits the site the next time, uncomment the following line:
-      // config.autoSyncPersistentDataPath = true;
-      // This autosyncing is currently not the default behavior to avoid regressing
-      // existing user projects that might rely on the earlier manual
-      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
-      // expected to change.
-
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-        // Mobile device style: fill the whole browser client area with the game canvas:
-
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
-        container.className = "unity-mobile";
-        canvas.className = "unity-mobile";
-
-        // To lower canvas resolution on mobile devices to gain some
-        // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
-
-
-      } else {
-        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
-
-        canvas.style.width = "960px";
-        canvas.style.height = "600px";
-      }
 
       loadingBar.style.display = "block";
 
       var script = document.createElement("script");
       script.src = loaderUrl;
-      script.onload = () => {
-        createUnityInstance(canvas, config, (progress) => {
+      script.onload = function () {
+        createUnityInstance(canvas, config, function (progress) {
           progressBarFull.style.width = 100 * progress + "%";
-              }).then((unityInstance) => {
-                loadingBar.style.display = "none";
-                fullscreenButton.onclick = () => {
-                  unityInstance.SetFullscreen(1);
-                };
-              }).catch((message) => {
-                alert(message);
-              });
-            };
+        }).then(function (unityInstance) {
+          loadingBar.style.display = "none";
+          fullscreenButton.onclick = function () {
+            unityInstance.SetFullscreen(1);
+          };
+        }).catch(function (message) {
+          alert(message);
+        });
+      };
 
       document.body.appendChild(script);
-
     </script>
   </body>
 </html>
